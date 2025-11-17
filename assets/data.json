@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "MacBook Pro",
+    "description": "Powerful laptop from Apple",
+    "price": 1999.99
+  },
+  {
+    "id": 2,
+    "title": "Dell XPS",
+    "description": "Lightweight Windows laptop",
+    "price": 1599.49
+  },
+  {
+    "id": 3,
+    "title": "HP Envy",
+    "description": "Performance meets value",
+    "price": 1099.00
+  },
+    {
+    "id": 3,
+    "title": "HP Envy",
+    "description": "Performance meets value",
+    "price": 1099.00
+  },
+  
+  {
+    "id": 5,
+    "title": "Apple Watch",
+    "description": "Smartwatch with fitness tracking",
+    "price": 399.99
+  },
+
+  {
+    "id": 7,
+    "title": "Logitech Mouse",
+    "description": "Ergonomic wireless mouse",
+    "price": 49.99
+  },
+  {
+    "id": 8,
+    "title": "Mechanical Keyboard",
+    "description": "RGB backlit mechanical keyboard",
+    "price": 129.99
+  },
+  {
+    "id": 9,
+    "title": "Dell Monitor",
+    "description": "27-inch 4K display",
+    "price": 349.99
+  },
+  {
+    "id": 10,
+    "title": "External Hard Drive",
+    "description": "2TB portable storage",
+    "price": 89.99
+  }
+]
